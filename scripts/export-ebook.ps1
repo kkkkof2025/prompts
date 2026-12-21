@@ -51,6 +51,7 @@ $files = @(
     "docs/durable-execution-agent-workflows.md",
     "docs/observability-tracing-agent-workflows.md",
     "examples/prompt-patterns.md",
+    "examples/prompt-templates.md",
     "examples/skill-card-template.md",
     "examples/agent-workflow-checklist.md",
     "examples/event-log/index.md",
